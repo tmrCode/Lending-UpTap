@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>UpTap — зарабатывай на обработке платежей за билеты театра и кино прямо с телефона</title>
+  <meta name="description" content="UpTap — это сервис, который позволяет получать доход за подтверждение платежей с билетов. Подключайся через смартфон, подтверждай транзакции за пару секунд и забирай свой процент. Получай свой пассивный доход от 1000 рублей в день.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Unbounded: 300 (Light), 400 (Regular), 600 (SemiBold), 800 (ExtraBold) -->
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="page">
+
+  <main class="main">
+
+    <!-- =================== HERO =================== -->
+    <section class="section hero" id="hero">
+      <div class="hero__bg">
+        <img class="parallax hero__layer hero__layer--building" data-parallax data-speed="0.2" alt="Фон здания"
+             src="assets/hero/building.png" />
+        <!-- 'people.png' включает людей + купюры -->
+        <img class="parallax hero__layer hero__layer--people" data-parallax data-speed="0.65" alt="Люди с телефонами"
+             src="assets/hero/people.png" />
+      </div>
+
+      <div class="container hero__container">
+        <h1 class="hero__logo" data-animate>UpTap</h1>
+
+        <p class="hero__subtitle" data-animate="delay-1">
+          Зарабатывай быстро на обработке платежей в один клик!
+        </p>
+
+        <a href="#form" class="btn btn--primary hero__cta" data-animate="delay-2" aria-label="Перейти к форме заявки">
+          Начать
+        </a>
+
+        <div class="banks" data-animate="delay-3" aria-label="Партнёрские банки">
+          <img src="assets/banks/alfabank.png" alt="Альфа Банк" />
+          <img src="assets/banks/ozonbank.png" alt="Ozon Банк" />
+          <img src="assets/banks/greencheck.png" alt="Green Check" />
+          <img src="assets/banks/raif.png" alt="Райффайзен" />
+          <img src="assets/banks/tbank.png" alt="Тинькофф" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== BENEFITS (экран 2) ============== -->
+    <section class="section benefits" id="benefits">
+      <img class="parallax benefits__bg-logos" data-parallax data-speed="0.18" alt=""
+           src="assets/benefits/logos-bg.png" aria-hidden="true"/>
+
+      <div class="container benefits__container">
+        <div class="benefits__content">
+          <h2 class="section__title" data-animate>Подключайся с телефона</h2>
+          <p class="section__subtitle" data-animate="delay-1">
+            Подтверждай покупки билетов в кино и театр за пару секунд и получай процент от каждой транзакции до 1000 рублей.
+          </p>
+
+          <ul class="benefits__list">
+            <li class="benefits-item" data-animate="delay-2">
+              <span class="benefits-item__icon">
+                <img src="assets/icons/gear.svg" alt="" aria-hidden="true">
+              </span>
+              <div class="benefits-item__text">
+                <div class="benefits-item__title">Простая настройка</div>
+                <div class="benefits-item__desc">Дело 1‑ой минуты</div>
+              </div>
+            </li>
+
+            <li class="benefits-item" data-animate="delay-3">
+              <span class="benefits-item__icon">
+                <img src="assets/icons/percent.svg" alt="" aria-hidden="true">
+              </span>
+              <div class="benefits-item__text">
+                <div class="benefits-item__title">Забирай свой процент</div>
+                <div class="benefits-item__desc">Автоматическое начисление</div>
+              </div>
+            </li>
+
+            <li class="benefits-item" data-animate="delay-4">
+              <span class="benefits-item__icon">
+                <img src="assets/icons/globe.svg" alt="" aria-hidden="true">
+              </span>
+              <div class="benefits-item__text">
+                <div class="benefits-item__title">Работай где угодно</div>
+                <div class="benefits-item__desc">Доход с любой точки мира</div>
+              </div>
+            </li>
+
+            <li class="benefits-item" data-animate="delay-5">
+              <span class="benefits-item__icon">
+                <img src="assets/icons/check.svg" alt="" aria-hidden="true">
+              </span>
+              <div class="benefits-item__text">
+                <div class="benefits-item__title">Официальные платежи</div>
+                <div class="benefits-item__desc">Никаких блокировок</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="benefits__mockup-wrap">
+          <img class="parallax benefits__mockup" data-parallax data-speed="0.55"
+               src="assets/benefits/iphone.png" alt="Экран приложения UpTap">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== HOW IT WORKS (экран 3) ============== -->
+    <section class="section how" id="how">
+      <div class="container how__container">
+        <h2 class="section__title" data-animate>Как это работает</h2>
+
+        <div class="how__grid" data-animate="delay-1" id="howGrid">
+          <article class="how-card is-active" data-step="1">
+            <img class="how-card__img" src="assets/how/iphone-step1.png" alt="Шаг 1: Проверка данных" />
+            <h3 class="how-card__title">Шаг 1</h3>
+          </article>
+          <article class="how-card" data-step="2">
+            <img class="how-card__img" src="assets/how/iphone-step2.png" alt="Шаг 2: Подтверждение" />
+            <h3 class="how-card__title">Шаг 2</h3>
+          </article>
+          <article class="how-card" data-step="3">
+            <img class="how-card__img" src="assets/how/iphone-step3.png" alt="Шаг 3: Доход" />
+            <h3 class="how-card__title">Шаг 3</h3>
+          </article>
+        </div>
+
+        <div class="how__hint" aria-hidden="true">
+          <img class="how__hint-icon" src="assets/icons/swipe.svg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== STEPS (экран 4) ============== -->
+    <section class="section steps" id="steps">
+      <div class="container steps__container">
+        <h2 class="section__title" data-animate>3 простых шага для старта</h2>
+
+        <ol class="steps__list">
+          <li class="step" data-animate="delay-1">
+            <div class="step__num">1</div>
+            <div class="step__card">
+              <img class="step__icon" src="assets/icons/step1.svg" alt="" aria-hidden="true">
+              <div>
+                <div class="step__title">Зарегистрируйся</div>
+                <div class="step__desc">Заполни форму обратной связи, указав свой Telegram (профиль должен быть открыт)</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="step" data-animate="delay-2">
+            <div class="step__num">2</div>
+            <div class="step__card">
+              <img class="step__icon" src="assets/icons/step2.svg" alt="" aria-hidden="true">
+              <div>
+                <div class="step__title">Получи ответ от менеджера</div>
+                <div class="step__desc">В ближайшее время менеджер свяжется с вами и поможет подключиться</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="step" data-animate="delay-3">
+            <div class="step__num">3</div>
+            <div class="step__card">
+              <img class="step__icon" src="assets/icons/step3.svg" alt="" aria-hidden="true">
+              <div>
+                <div class="step__title">Приступай к работе</div>
+                <div class="step__desc">Зарабатывай с комиссии от продажи билетов больше 1000 рублей в день</div>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============== FORM (экран 5) ============== -->
+    <section class="section form" id="form">
+      <div class="container form__container">
+        <h2 class="section__title" data-animate>Оставь заявку</h2>
+        <p class="section__subtitle" data-animate="delay-1">Укажи личный Telegram для связи с менеджером</p>
+
+        <form class="lead-form" id="leadForm" novalidate data-animate="delay-2">
+          <input type="text" class="lead-form__hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="input">
+            <input id="tg" name="telegram" type="text" inputmode="text" autocomplete="off"
+                   placeholder="@nickname" aria-label="Telegram никнейм">
+          </div>
+
+          <p class="form__note">Твой профиль Telegram должен быть открыт для входящих сообщений</p>
+
+          <button class="btn btn--primary" type="submit" aria-label="Отправить заявку">Отправить</button>
+
+          <p class="form__status" id="formStatus" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <noscript>Для корректной работы анимаций включите JavaScript.</noscript>
+  <script src="./script.js" defer></script>
+</body>
+</html>
